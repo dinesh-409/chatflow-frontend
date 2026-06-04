@@ -1,4 +1,9 @@
-@import "tailwindcss";
+/* =====================
+   TAILWIND CORE
+===================== */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
 /* =====================
    THEME VARIABLES
@@ -26,7 +31,6 @@ body {
 /* =====================
    CHAT CURSOR
 ===================== */
-
 .cursor {
   display: inline-block;
   width: 8px;
